@@ -1,0 +1,14 @@
+Raw tracts downloaded:                   2,181
+Dropped - no median home value:             64
+Dropped - missing one or more features:      9
+    missing median_income: 8
+    missing house_age: 1
+Tracts kept for modeling:                2,108
+
+Capped values among kept tracts:
+  Home value at $2M cap:          7
+  Income at $250k cap:           41
+  Year built at 1939 floor:     133
+
+Median home value: min $55,800, median $443,550, max $2,000,001
+Counties represented: 21 of 21
