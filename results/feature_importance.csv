@@ -1,0 +1,9 @@
+feature,r2_drop_mean,r2_drop_std
+median_income,0.9482,0.063
+miles_to_manhattan,0.2521,0.0193
+avg_household_size,0.1395,0.0363
+median_rooms,0.0695,0.0121
+pct_owner,0.0383,0.0049
+county,0.0339,0.0034
+population,0.0302,0.0072
+house_age,0.0043,0.0053

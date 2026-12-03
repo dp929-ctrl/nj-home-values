@@ -1,0 +1,5 @@
+model,cv_r2_mean,cv_r2_std,test_r2,test_rmse,test_mae
+Linear regression,0.691,0.023,0.616,153240.0,91864.0
+Random forest,0.737,0.032,0.631,150271.0,84812.0
+Linear regression (log price),0.67,0.014,0.577,160791.0,92212.0
+Random forest (log price),0.732,0.03,0.638,148799.0,80917.0

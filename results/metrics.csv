@@ -1,0 +1,4 @@
+model,cv_r2_mean,cv_r2_std,test_r2,test_rmse,test_mae
+Baseline (average),-0.002,0.002,-0.002,247553.0,165073.0
+Linear regression,0.691,0.023,0.616,153240.0,91864.0
+Random forest,0.737,0.032,0.631,150271.0,84812.0
