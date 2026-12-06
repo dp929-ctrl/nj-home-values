@@ -26,4 +26,8 @@ MAIN LIMITATION: neighborhoods worth 1 million dollars or more
     34009020902  Cape May  actual $1,959,000  predicted $1,117,956  (39.0907, -74.7317)
     34029738001  Ocean     actual $1,147,700  predicted $  450,684  (39.6001, -74.2229)
 
+SPLIT CHECK (20 other train/test splits, same model settings):
+  Average test R² 0.701 (range 0.607 to 0.771); 10 of 20 splits meet the 0.70 target
+  The official split (seed 42) scored 0.631, lower than 90% of the splits
+
 EXPERIMENT (log of price): best CV R² 0.732 vs. final model 0.737 -> KEEP the original model
