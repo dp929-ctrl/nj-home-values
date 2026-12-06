@@ -1,0 +1,29 @@
+QUESTION 1: How well can public Census data predict NJ neighborhood home values?
+  Final model: Random forest (highest cross-validation R²)
+  Cross-validation R² (training data): 0.737 -> meets the 0.70 target
+  Test R² (held-out data):             0.631 -> misses the 0.70 target
+  Test set: average miss $84,812; median miss 12.0% of the actual value; 60.2% of neighborhoods predicted within 15%
+
+QUESTION 2: What drives home values the most? (drop in test R² when shuffled)
+  1. Median income        0.948
+  2. Miles to Manhattan   0.252
+  3. Household size       0.140
+  4. Rooms                0.069
+  5. % owners             0.038
+  6. County               0.034
+  7. Population           0.030
+  8. House age            0.004
+
+MAIN LIMITATION: neighborhoods worth 1 million dollars or more
+  13 of 422 test neighborhoods (3.1%) are worth 1M+ dollars
+  They cause 51.8% of the total squared error
+  Underpredicted: 13 of 13
+  Median miss: 42.9% (vs. 11.9% for all other neighborhoods)
+  Five biggest misses (tract center coordinates):
+    34021004502  Mercer    actual $1,937,500  predicted $  821,734  (40.3481, -74.6718)
+    34025803800  Monmouth  actual $2,000,001  predicted $1,024,786  (40.3550, -74.0085)
+    34003002100  Bergen    actual $2,000,001  predicted $1,111,236  (40.9688, -73.9169)
+    34009020902  Cape May  actual $1,959,000  predicted $1,117,956  (39.0907, -74.7317)
+    34029738001  Ocean     actual $1,147,700  predicted $  450,684  (39.6001, -74.2229)
+
+EXPERIMENT (log of price): best CV R² 0.732 vs. final model 0.737 -> KEEP the original model
