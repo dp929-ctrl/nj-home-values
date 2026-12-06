@@ -17,6 +17,7 @@
 |-|-|-|-|
 |1|Tue, Dec 1, 2026|Planning, setup, data download, cleaning|[day1\_2026-12-01.md](day1_2026-12-01.md)|
 |2|Thu, Dec 3, 2026|Exploration, models, evaluation|[day2\_2026-12-03.md](day2_2026-12-03.md)|
+|3|Sun, Dec 6, 2026|Fresh-clone test, conclusion, split check, report|[day3\_2026-12-06.md](day3_2026-12-06.md)|
 
 
 
