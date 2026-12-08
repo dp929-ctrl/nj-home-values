@@ -72,7 +72,7 @@ Requires Python 3.13 (developed in Google Colab on Python 3.13.18). Library vers
 
 
 
-bash
+```bash
 
 git clone https://github.com/dp929-ctrl/nj-home-values.git
 
@@ -85,7 +85,7 @@ source .venv/bin/activate          # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 
 jupyter nbconvert --to notebook --execute --inplace nj_home_values.ipynb
-
+```
 
 
 Alternatively, open `nj_home_values.ipynb` in Jupyter or VS Code and choose **Run All**.
